@@ -1,0 +1,4 @@
+interface:
+  display_name: "diorama"
+  short_description: "从建筑照片补全遮挡，用 Sculta 建模和 Blender 渲染微缩场景"
+  default_prompt: "用 $diorama 根据这些照片还原建筑，补全遮挡，交付可编辑的微缩模型、PBR 渲染图和推断说明。"
